@@ -30,4 +30,4 @@ To deploy to GitHub Pages:
 npm run build
 npm run deploy
 ```
-The website deploys to https://rscode999.github.io/rithya-bday/#/.
+The website deploys to https://rscode999.github.io/rithya-bday.
