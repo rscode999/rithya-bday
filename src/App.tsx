@@ -153,7 +153,7 @@ export default function Home(): React.JSX.Element {
               im so cute so it dosent matter. im just a cutie patootie.
             </p>
 
-            <img src={`${import.meta.env.BASE_URL}img2.png`} alt="you are a cutie patootie"/>
+            <img src={`${import.meta.env.BASE_URL}img2.png`} alt="you are a cutie patootie" style={{'width': '25vw'}}/>
 
             <div className="about-signature">
               <span>now give me more coffee</span>
@@ -187,7 +187,7 @@ export default function Home(): React.JSX.Element {
               i even liek sweet potatos.
             </p>
 
-            <img src={`${import.meta.env.BASE_URL}peanut.png`} alt="peanuts"></img>
+            <img src={`${import.meta.env.BASE_URL}peanut.png`} alt="peanuts" style={{'width': '25vw'}}></img>
 
             <br/>
             <br/>
@@ -208,7 +208,7 @@ export default function Home(): React.JSX.Element {
               said i should learn it.
             </p>
 
-            <img src={`${import.meta.env.BASE_URL}java.png`}  alt="java"></img>
+            <img src={`${import.meta.env.BASE_URL}java.png`}  alt="java" style={{'width': '25vw'}}></img>
 
             <div className="about-signature">
               <span>i relaly need more coffee</span>
@@ -245,7 +245,7 @@ export default function Home(): React.JSX.Element {
               ✧ GOING OUT ✧
             </span>
 
-            <img src={`${import.meta.env.BASE_URL}party.jpeg`} alt='going out' style={{'width': '25vw', 'height': '45vh'}}/>
+            <img src={`${import.meta.env.BASE_URL}party.jpeg`} alt='going out' style={{'width': '25vw'}}/>
 
             <p className="about-text">
               why get drunk when you can do coding? i will just get joint pain anyway.
@@ -258,7 +258,7 @@ export default function Home(): React.JSX.Element {
               ✧ MATH ✧
             </span>
 
-            <img src={`${import.meta.env.BASE_URL}graph.png`} alt='graph theory' style={{'width': '45vw', 'height': '35vh'}}/>
+            <img src={`${import.meta.env.BASE_URL}graph.png`} alt='graph theory' style={{'width': '25vw'}}/>
 
             <p className="about-text">
               graph thoery sucks. ORIE is terrible. coding is way better!
@@ -271,7 +271,7 @@ export default function Home(): React.JSX.Element {
               ✧ SABRINA CARPENTER ✧
             </span>
 
-            <img src={`${import.meta.env.BASE_URL}sabrina.png`} alt='graph theory' style={{'width': '25vw', 'height': '45vh'}}/>
+            <img src={`${import.meta.env.BASE_URL}sabrina.png`} alt='graph theory' style={{'width': '25vw'}}/>
 
             <p className="about-text">
               i really hate sarbina crapenter. ever since i was a little kid seeing her on disney channel.
@@ -287,7 +287,7 @@ export default function Home(): React.JSX.Element {
               ✧ YAP SESSIONS ✧
             </span>
 
-            <img src={`${import.meta.env.BASE_URL}help.png`} alt='emergency yap session' style={{'width': '40vw', 'height': '25vh'}}/>
+            <img src={`${import.meta.env.BASE_URL}help.png`} alt='emergency yap session' style={{'width': '25vw'}}/>
 
             <p className="about-text">
               omg liek i totally hate being stuck on the phone for six hours straight.
@@ -318,7 +318,7 @@ export default function Home(): React.JSX.Element {
             <span className="section-subheader">
               me getting sniped
             </span>
-            <img src={`${import.meta.env.BASE_URL}snipe.jpeg`} alt="snipe" style={{'width': '45vw', 'height': '65vh'}}/>
+            <img src={`${import.meta.env.BASE_URL}snipe.jpeg`} alt="snipe" style={{'width': '25vw'}}/>
             <p className="about-text">
               i got sniped in statler hall in the one time i acutally got work done
             </p>
@@ -329,7 +329,7 @@ export default function Home(): React.JSX.Element {
             <span className="section-subheader">
               wow, i look hot
             </span>
-            <img src={`${import.meta.env.BASE_URL}ilookhot.png`} alt="i look so hot" style={{'width': '45vw', 'height': '65vh'}}/>
+            <img src={`${import.meta.env.BASE_URL}ilookhot.png`} alt="i look so hot" style={{'width': '25vw'}}/>
             <p className="about-text">
               i like staring at myself in videos. wow, i look so hot!
             </p>
@@ -340,7 +340,7 @@ export default function Home(): React.JSX.Element {
             <span className="section-subheader">
               filler
             </span>
-            <img src={`${import.meta.env.BASE_URL}filler.jpg`} alt="i look so hot" style={{'width': 'vw', 'height': '65vh'}}/>
+            <img src={`${import.meta.env.BASE_URL}filler.jpg`} alt="i look so hot" style={{'width': '25vw'}}/>
             <p className="about-text">
               i said im so good at filler but i couldnt beat a filler noob. i just like to win in filler but not this time. i still cant get over this.
             </p>
@@ -351,7 +351,7 @@ export default function Home(): React.JSX.Element {
             <span className="section-subheader">
               going out
             </span>
-            <img src={`${import.meta.env.BASE_URL}gayhere.jpeg`} alt="going out" style={{'width': '35vw', 'height': '65vh'}}/>
+            <img src={`${import.meta.env.BASE_URL}gayhere.jpeg`} alt="going out" style={{'width': '25vw'}}/>
             <p className="about-text">
               i found this funny sign and took a picture under it. i could baerly walk straight but who cares?
               good vibes. its all about having fun, espceially if its your last semester at school.
@@ -364,7 +364,7 @@ export default function Home(): React.JSX.Element {
             <span className="section-subheader">
               i love angelina since i was a sperm
             </span>
-            <img src={`${import.meta.env.BASE_URL}sperm.png`} alt="i love angelina since i was a sperm" style={{'width': '25vw', 'height': '65vh'}}/>
+            <img src={`${import.meta.env.BASE_URL}sperm.png`} alt="i love angelina since i was a sperm" style={{'width': '25vw'}}/>
             <p className="about-text">
               i got so drunk that i confessed my love for angelina. 🫰 i drank three shots of tequila at once. then i said i loved her since she was a sperm.
             </p>
